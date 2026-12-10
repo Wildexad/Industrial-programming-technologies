@@ -84,3 +84,17 @@ UUID используется в обработчике `/user` (`uuid.NewString
 go fmt ./...
 go vet ./...
 ```
+
+## Скриншоты выполнения
+
+Проверка версий окружения (введены команды `go version` и `git --version`):
+
+![Проверка версий](screenshots/01_go_version_git_version.png)
+
+Запуск сервера (введена команда `helloapi.exe`, в логе старт и обработка запросов):
+
+![Запуск сервера](screenshots/02_server_start.png)
+
+Проверка эндпоинтов через curl (`/hello`, `/user`, `/health` — все 200 OK):
+
+![Проверка эндпоинтов](screenshots/03_curl_hello_user_health.png)
