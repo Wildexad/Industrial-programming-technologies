@@ -1,0 +1,12 @@
+# Нормализация переводов строк: в репозитории хранится LF,
+# чтобы go fmt/go vet не ругались на CRLF при проверке на Windows
+* text=auto
+*.go text eol=lf
+*.mod text eol=lf
+*.sum text eol=lf
+*.md text eol=lf
+
+# Бинарные файлы
+*.exe binary
+*.png binary
+*.docx binary
