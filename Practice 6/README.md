@@ -45,3 +45,25 @@ curl -X POST http://localhost:8080/users -H "Content-Type: application/json" -d 
 curl -X POST http://localhost:8080/notes -H "Content-Type: application/json" -d '{"title":"Первая заметка","content":"Текст...","userId":1,"tags":["go","gorm"]}'
 curl http://localhost:8080/notes/1
 ```
+
+## Скриншоты
+
+### Запуск сервера
+
+![server](screenshots/screenshot_pz6_01_server_start.png)
+
+### POST /users — создание пользователя
+
+![create user](screenshots/screenshot_pz6_02_curl_create_user.png)
+
+### POST /notes — создание заметки с тегами
+
+![create note](screenshots/screenshot_pz6_03_curl_create_note.png)
+
+### GET /notes/1 — получение заметки с автором и тегами
+
+![get note](screenshots/screenshot_pz6_04_curl_get_note.png)
+
+### psql: схема БД (`\dt` и `\d note_tags`)
+
+![schema](screenshots/screenshot_pz6_05_psql_schema.png)

@@ -32,3 +32,25 @@ curl "http://localhost:8080/ttl?key=test"               # TTL for test: 10s (у�
 # через 10+ секунд:
 curl "http://localhost:8080/get?key=test"               # 404 key not found (expired or missing)
 ```
+
+## Скриншоты
+
+### Запуск сервера
+
+![server](screenshots/screenshot_pz7_01_server_start.png)
+
+### GET /set?key=test&value=hello
+
+![set](screenshots/screenshot_pz7_02_curl_set.png)
+
+### GET /get?key=test
+
+![get](screenshots/screenshot_pz7_03_curl_get.png)
+
+### GET /ttl?key=test
+
+![ttl](screenshots/screenshot_pz7_04_curl_ttl.png)
+
+### После истечения TTL (10+ секунд)
+
+![expired](screenshots/screenshot_pz7_05_curl_expired.png)

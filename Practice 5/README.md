@@ -31,3 +31,17 @@ go run .
 ```sql
 SELECT id, title, done, created_at FROM tasks ORDER BY id;
 ```
+
+## Скриншоты
+
+### psql: создание БД `todo` и таблицы `tasks`
+
+![psql create](screenshots/screenshot_pz5_01_psql_create.png)
+
+### `go run .`: вставка задач и вывод списка
+
+![go run](screenshots/screenshot_pz5_02_go_run.png)
+
+### psql: `SELECT * FROM tasks`
+
+![psql select](screenshots/screenshot_pz5_03_psql_select.png)
